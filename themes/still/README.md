@@ -20,7 +20,7 @@ After editing the CSS, upload it again with UPDATE: the extension stores a copy 
 
 ## Design
 
-- 15px system sans-serif body, 1.75 line height, 768px maximum outer width with 28px side padding.
+- 15px system sans-serif body with a 1.75 line height. With **Content Width → AUTO**, the centered column uses 72% of the space available beside the table of contents, from 768px up to 1440px. In narrower spaces it fits the available width. Use **FULL** for edge-to-edge tables or code.
 - White / charcoal backgrounds, neutral inline code and restrained syntax colors.
 - Heading hierarchy without divider lines; tables with horizontal rules and preserved Markdown column alignment.
 - Scrollable code, tables and display math; visible keyboard focus; compact footnotes.

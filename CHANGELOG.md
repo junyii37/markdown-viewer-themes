@@ -1,5 +1,9 @@
 # Changelog
 
+## Still 1.2 — 2026-11-24
+
+- Let AUTO grow with the space available beside the table of contents, up to 1440px. Fixed width presets and FULL remain available.
+
 ## Still 1.1 — 2026-11-17
 
 - Keep scrollbar colors in sync during live light / dark changes.
