@@ -4,7 +4,7 @@ Two reading themes for the [Markdown Viewer](https://github.com/simov/markdown-v
 
 ## Still
 
-Quiet monochrome colors, focused typography and soft code blocks. Inspired by the reading experience of ChatGPT and Codex; an independent, unofficial theme.
+Quiet monochrome colors, soft code blocks and a reading column that expands on wide screens when Content Width is set to AUTO. Inspired by the reading experience of ChatGPT and Codex; an independent, unofficial theme.
 
 | Light | Dark |
 | :---: | :---: |
