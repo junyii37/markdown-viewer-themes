@@ -61,8 +61,6 @@ scripts/sync_preview.py   Refresh preview CSS after edits
 
 The CSS files are self-contained; no build tools or downloaded fonts are needed. After editing Still, run `python3 scripts/sync_preview.py`. Keep the uploaded CSS below the extension's 8KB limit. Check light and dark appearance, narrow windows, long code lines, tables, formulas and the ToC before release.
 
-Local working directory: `/Users/junyii37/Documents/codexspace/markdown-viewer-themes`.
-
 ## License
 
 [MIT](LICENSE). Original Clay theme and license retained. See the [Clay guide](themes/clay/README.md) for the original creation notes.
