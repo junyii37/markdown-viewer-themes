@@ -39,4 +39,4 @@ This theme styles Markdown content, not the extension's settings screen. It cann
 
 ## License
 
-[MIT](../../LICENSE). Adapted from Clay by Junyi He.
+[MIT](../../LICENSE). Adapted from Clay by [junyii37](https://github.com/junyii37).
